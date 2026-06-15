@@ -32,5 +32,5 @@ I am a second-year Computer Engineering student with a strong passion for cybers
 ---
 
 ## 📫 Connect with me:
-- **LinkedIn:** [Insert your LinkedIn Profile Link]
-- **Codeforces:** [Insert your Codeforces Profile Link]
+- **LinkedIn:** [(https://www.linkedin.com/in/qusay-wahhoud-2a84b83a2?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)]
+- **Codeforces:** [(https://codeforces.com/profile/@QusayWa)]
